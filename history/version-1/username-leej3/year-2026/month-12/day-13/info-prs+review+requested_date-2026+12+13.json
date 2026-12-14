@@ -1,4 +1,6 @@
 [
+ "https://github.com/conda-forge/r-salso-feedstock/pull/16",
+ "https://github.com/conda-forge/r-noncompart-feedstock/pull/13",
  "https://github.com/conda-forge/r-survc1-feedstock/pull/4",
  "https://github.com/conda-forge/r-rtf-feedstock/pull/5"
 ]
